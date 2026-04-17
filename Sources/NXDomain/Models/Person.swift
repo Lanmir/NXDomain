@@ -11,6 +11,7 @@ public enum DeviceType: String, CaseIterable {
     case iphone
     case ipad
     case mac
+    case android
 }
 
 public struct Person: Identifiable {
